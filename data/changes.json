@@ -3904,5 +3904,17 @@
   "name": "Qate AI",
   "what": "page content changed",
   "url": "https://www.qate.ai"
+ },
+ {
+  "date": "2026-11-29",
+  "name": "Applitools",
+  "what": "pricing figures changed: ",
+  "url": "https://applitools.com/pricing/"
+ },
+ {
+  "date": "2026-11-29",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
  }
 ]
