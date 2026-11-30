@@ -90,15 +90,15 @@
   "prices": []
  },
  "stagehand": {
-  "hash": "e5eb115423e5ff2143da7553f4878e1e215e83629b9a7e808f51822fc2660a4e",
+  "hash": "0b2f30274d047f48342a3f48ddf979e8b88deb74f5a54596b4f53950d5335675",
   "prices": []
  },
  "skyvern": {
-  "hash": "2504d721a2d60b57e67ba6bf177ccffe817b541fd421fcbb14a09b3c6fbdefe9",
+  "hash": "07409a963ef83cdfa5d2cfc5f2f02e0d0a2f063f443aa77561c52ce1811dfa56",
   "prices": []
  },
  "browser-use": {
-  "hash": "cc9baec02beb2a88d6acd6989fb67a0cdef8c463798f466e9f44a7823724e2af",
+  "hash": "d72a1c1c547e543e9fd23d2f19648a93173b80de5bcd76230f49cc1c12e1f5ad",
   "prices": []
  },
  "testrigor": {
@@ -110,7 +110,7 @@
   "prices": []
  },
  "midscene": {
-  "hash": "70ff22b749b4e28fab46709f1950798d3065dcec6af27adcb608da47d578a871",
+  "hash": "8fa15efeb9e584a15e16f059f72efc2d235f8ffaf404a729307ee1cbf50ea54b",
   "prices": []
  },
  "shortest": {
@@ -132,7 +132,7 @@
   "prices": []
  },
  "testzeus-hercules": {
-  "hash": "05ee6112e30f353c4f6e7d42722fad6ad84579ddd9eaa87d922f19bde666d38a",
+  "hash": "25551ed74e9230563da052492950d8e067a4e7c84a02b93d5bfc6484d4bcddec",
   "prices": []
  },
  "arbigent": {
@@ -148,7 +148,7 @@
   "prices": []
  },
  "testerarmy-e2e": {
-  "hash": "4e6e3862186523b26daf04199981c30f832a571d01d28bff9505defa8e36b43f",
+  "hash": "e78ce0c73435e67ef9c8c13cfd93410fb1f73f6f161f322271cbe00ef754ccb8",
   "prices": []
  },
  "endtest": {
@@ -184,11 +184,11 @@
   "prices": []
  },
  "optics-framework": {
-  "hash": "d47a12f216afec52eff0dae20761c8e434c9a60f797f8cdad37eefaaaee9adf8",
+  "hash": "2fd54535815e3c222c182b577f7b83e21749b7a645b1d29cee7f7b7161126ca8",
   "prices": []
  },
  "agent-qa": {
-  "hash": "6b19e09054816735e106acbb09a5f597d3a222ad1e1398e47ff6c2cc5014a1e2",
+  "hash": "ce624456b47514cadf8254d728f6b4634e54f444fbcd13d59254502ccdd7c5d7",
   "prices": []
  },
  "autify-aximo": {
