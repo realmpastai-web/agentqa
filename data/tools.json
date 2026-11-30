@@ -1301,7 +1301,7 @@
    "UI, API, visual, AI-agent, load and security tests written by AI as readable Playwright code (plus a load-test script and eval YAML)",
    "pull request checks and comments (Solo plan and above)"
   ],
-  "pricing": "Official pricing page (checked 2026-11-11): Free $0 (15 AI-written tests/month, 10 cloud runs/month, 1 project, no card); Solo $15/mo (60 tests/month, self-healing, PR checks); Pro $39/mo (200 tests/month, 3 projects); Team $119/mo (750 tests/month, 10 projects, priority support); annual billing saves 20%. CI runs on your own infrastructure are unlimited on every plan. Managed Testing with a forward-deployed QAShift engineer starts at $499/mo per the page.",
+  "pricing": "Official pricing page (checked 2026-11-30): Autonomous QA plans (all six agents on every plan): Free $0 (1 project, 25 pooled agent credits/mo, unlimited runs in your own CI); Builder $29/mo (2 projects, 150 credits/mo, PR checks); Growth $99/mo (5 projects, 600 credits/mo, merge gating); Scale $299/mo (20 projects, 2,000 credits/mo). Reports only: Free $0, Reports Plus $12/mo, Reports Team $49/mo. Managed QA: Launch $1,499/mo (12 engineer hours), Growth $3,499/mo (30 hours), Scale $7,999/mo (80 hours); extra work $75 per engineer hour.",
   "free_tier": true,
   "open_source": false,
   "integrations": [
