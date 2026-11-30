@@ -4054,5 +4054,65 @@
   "name": "agent-qa (vostride)",
   "what": "page content changed",
   "url": "https://github.com/vostride/agent-qa"
+ },
+ {
+  "date": "2026-11-30",
+  "name": "TestMu AI (formerly LambdaTest)",
+  "what": "page content changed",
+  "url": "https://www.testmu.ai/pricing"
+ },
+ {
+  "date": "2026-11-30",
+  "name": "Playwright MCP",
+  "what": "page content changed",
+  "url": "https://github.com/microsoft/playwright-mcp"
+ },
+ {
+  "date": "2026-11-30",
+  "name": "Stagehand",
+  "what": "page content changed",
+  "url": "https://github.com/browserbase/stagehand"
+ },
+ {
+  "date": "2026-11-30",
+  "name": "Browser Use",
+  "what": "page content changed",
+  "url": "https://github.com/browser-use/browser-use"
+ },
+ {
+  "date": "2026-11-30",
+  "name": "TestZeus Hercules",
+  "what": "page content changed",
+  "url": "https://github.com/test-zeus-ai/testzeus-hercules"
+ },
+ {
+  "date": "2026-11-30",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-11-30",
+  "name": "Optics Framework",
+  "what": "page content changed",
+  "url": "https://github.com/mozarkai/optics-framework"
+ },
+ {
+  "date": "2026-11-30",
+  "name": "TestOptim AI",
+  "what": "page content changed",
+  "url": "https://www.testoptim.com/pricing"
+ },
+ {
+  "date": "2026-11-30",
+  "name": "ACCELQ",
+  "what": "page content changed",
+  "url": "https://www.accelq.com/"
+ },
+ {
+  "date": "2026-11-30",
+  "name": "BugBug",
+  "what": "page content changed",
+  "url": "https://www.bugbug.io/pricing/"
  }
 ]

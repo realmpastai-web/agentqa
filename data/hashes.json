@@ -20,7 +20,7 @@
   "prices": []
  },
  "testmu-ai": {
-  "hash": "550bcea9c859d76b14b173189bd9cb884c66ce8c912d21556063d89da78c8266",
+  "hash": "e4e10f56455ae0958570cf9da513ec18881ac77ed470f672d02c942f98847fac",
   "prices": [
    "$103/mo",
    "$139 /mo",
@@ -86,11 +86,11 @@
   ]
  },
  "playwright-mcp": {
-  "hash": "1b91871e42cee1dc9725c324442677ee3822b3fa0c1c6001c8e299ccfef77e29",
+  "hash": "39a31cd33222b18c9922fb2e8f0ff3ebc9fbe842e1ebfe16eb0d7da2592cf47e",
   "prices": []
  },
  "stagehand": {
-  "hash": "0b2f30274d047f48342a3f48ddf979e8b88deb74f5a54596b4f53950d5335675",
+  "hash": "ce3370e93d5db0cd7b5b1d6adb075526bee305b00b3e795d4c93adaaa33d5d9f",
   "prices": []
  },
  "skyvern": {
@@ -98,7 +98,7 @@
   "prices": []
  },
  "browser-use": {
-  "hash": "d72a1c1c547e543e9fd23d2f19648a93173b80de5bcd76230f49cc1c12e1f5ad",
+  "hash": "55f697bd0d61c35208ffd17505c5ee0f2863f3c407995036585bfc0c1d2d342d",
   "prices": []
  },
  "testrigor": {
@@ -132,7 +132,7 @@
   "prices": []
  },
  "testzeus-hercules": {
-  "hash": "25551ed74e9230563da052492950d8e067a4e7c84a02b93d5bfc6484d4bcddec",
+  "hash": "7f1f1d10e1444d9c4526d3873db6d2463bf8f2f924eba9416dd797ddb68259c6",
   "prices": []
  },
  "arbigent": {
@@ -148,7 +148,7 @@
   "prices": []
  },
  "testerarmy-e2e": {
-  "hash": "e78ce0c73435e67ef9c8c13cfd93410fb1f73f6f161f322271cbe00ef754ccb8",
+  "hash": "ded88a5e7550de05dac1981a9f7111dc467cb96ea5a8590499c4eb5dc9f6fdb6",
   "prices": []
  },
  "endtest": {
@@ -184,7 +184,7 @@
   "prices": []
  },
  "optics-framework": {
-  "hash": "2fd54535815e3c222c182b577f7b83e21749b7a645b1d29cee7f7b7161126ca8",
+  "hash": "2ca9ee516a04e639c6ffe47ab2d2759bf5d48d8f9b18375d412a3e80a8cd1748",
   "prices": []
  },
  "agent-qa": {
@@ -222,7 +222,7 @@
   "prices": []
  },
  "testoptim": {
-  "hash": "e7ca1e5f0a5204c77f5a7369b6d201bfb8014ba9d4f5e891356c4da7dae18899",
+  "hash": "fb9f5f213f6c3438ac972b33a9423cd9d240ad5a99f5fcd5be27b2a59785374c",
   "prices": []
  },
  "bugshunter": {
@@ -404,7 +404,7 @@
   "prices": []
  },
  "accelq": {
-  "hash": "d832402a760e2908d9737456796c80f8c2b4f38e830328985a07d46a76218bb7",
+  "hash": "161965268a751c2232f0b87852cc32976c8843cf88699bdc8b7a540e6a97091c",
   "prices": []
  },
  "tricentis-tosca": {
@@ -439,7 +439,7 @@
   "prices": []
  },
  "bugbug": {
-  "hash": "006e7fcf862a079b8356e081a836377ffe56806a1428b60fb95cfa75603650e8",
+  "hash": "b11b6dc4d6ccb52c6a1f278da38dcfcdd07af78bc0423ec2ec1fa7ae266e1337",
   "prices": [
    "$50/mo"
   ]
