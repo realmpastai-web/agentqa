@@ -4210,5 +4210,11 @@
   "name": "Wopee.io",
   "what": "page content changed",
   "url": "https://wopee.io/pricing"
+ },
+ {
+  "date": "2026-12-01",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
  }
 ]
