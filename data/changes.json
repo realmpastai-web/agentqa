@@ -4342,5 +4342,11 @@
   "name": "Drizz",
   "what": "page content changed",
   "url": "https://www.drizz.dev/pricing"
+ },
+ {
+  "date": "2026-12-02",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
  }
 ]
