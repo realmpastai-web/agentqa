@@ -94,7 +94,7 @@
   "prices": []
  },
  "skyvern": {
-  "hash": "2cd86a3b7db7792c3acbbc262b215c2aaac8689e6d541612037b029adb1e0a3e",
+  "hash": "da8a3525de2cc4b65cea53d7615d416af06e651da95ac44e4d295fb46ffd4cf0",
   "prices": []
  },
  "browser-use": {
@@ -184,7 +184,7 @@
   "prices": []
  },
  "optics-framework": {
-  "hash": "2db2fc1c7d0b3ec9cc7ff5ebc0a627fb338214c5bbcfd9d9a802898c92d64bf1",
+  "hash": "04d5283974d4c90fce973ed88fd2d702ef46fff5422acad95340a262de4b4208",
   "prices": []
  },
  "agent-qa": {
@@ -241,7 +241,7 @@
   ]
  },
  "rainforest-qa": {
-  "hash": "57c7d02801b0485673374d0b882880cece358da828a35232142fbd8aac718bdb",
+  "hash": "5a185fbb92148214d6363d86ca72e8de35647f7b0e6f13c5b19d922a746b129a",
   "prices": []
  },
  "autosana": {
