@@ -4780,5 +4780,89 @@
   "name": "Rainforest QA",
   "what": "page content changed",
   "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Applitools",
+  "what": "pricing figures changed: ",
+  "url": "https://applitools.com/pricing/"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Playwright MCP",
+  "what": "page content changed",
+  "url": "https://github.com/microsoft/playwright-mcp"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Stagehand",
+  "what": "page content changed",
+  "url": "https://github.com/browserbase/stagehand"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Skyvern",
+  "what": "page content changed",
+  "url": "https://github.com/Skyvern-AI/skyvern"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Browser Use",
+  "what": "page content changed",
+  "url": "https://github.com/browser-use/browser-use"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Optics Framework",
+  "what": "page content changed",
+  "url": "https://github.com/mozarkai/optics-framework"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "agent-qa (vostride)",
+  "what": "page content changed",
+  "url": "https://github.com/vostride/agent-qa"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Autify Aximo",
+  "what": "page content changed",
+  "url": "https://autify.com/pricing"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Robonito",
+  "what": "page content changed",
+  "url": "https://robonito.com/pricing/"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Mechasm",
+  "what": "page content changed",
+  "url": "https://mechasm.ai/pricing"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "Testronaut CLI",
+  "what": "page content changed",
+  "url": "https://github.com/mission-testronaut/testronaut-cli"
+ },
+ {
+  "date": "2026-12-06",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
  }
 ]

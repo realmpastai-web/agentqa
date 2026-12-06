@@ -62,10 +62,8 @@
   ]
  },
  "applitools": {
-  "hash": "ba6803bd8c1896861440e8b4a4ef08ff72a4309698e5aa88e31bba460a2c0085",
-  "prices": [
-   "$667 / mo"
-  ]
+  "hash": "f4a7709c00e645f9ae7d8eadfda6ff76ded171bf3502861ecf70ef31775b43f4",
+  "prices": []
  },
  "reflect": {
   "hash": "f32549e2d52edab3fa163bc200ddcd958549a04f84db25eb24aeed57f4085228",
@@ -86,19 +84,19 @@
   ]
  },
  "playwright-mcp": {
-  "hash": "7dbb2ca707aeda112e28148151f1f95e86a73f2a5f8694d39d5b0c9ca62ad632",
+  "hash": "14b67733dcef45d4015a0c2db8719d0ff1bac14fc13ca934881a8f5a36b61354",
   "prices": []
  },
  "stagehand": {
-  "hash": "1b79e078b1799724e82eb02203aea89c6bb674f469fc38439a9b6594ddf85cf9",
+  "hash": "f662c2ec9450f85efe85cf7419c4e9e95d30bf535a6d25eec18268747fadec38",
   "prices": []
  },
  "skyvern": {
-  "hash": "f82dcc4335cdcaba7da6bbf601d0652a901ce77e1f30595b29479bd6031835f6",
+  "hash": "fc45f802b086193fd5715a52c738292547c780562e3cf35fa272f1f1ef5be99d",
   "prices": []
  },
  "browser-use": {
-  "hash": "b75db7bc6f261f33246c1c12c1bd8c82843cbf2daa76c625eeecf6f216ab3a25",
+  "hash": "5f3374acbdfc9647dacfd1a774f17491be3214b56a1d3f99f87e6873b8b7da02",
   "prices": []
  },
  "testrigor": {
@@ -148,7 +146,7 @@
   "prices": []
  },
  "testerarmy-e2e": {
-  "hash": "08797f08d8ddeae31931ff4a5dedce8a290aa441f8c6d3fc3b2e2eaef03cf648",
+  "hash": "cba10f14a39b03492452a243e328b8503787f191ebeab47886b0f3c66098c544",
   "prices": []
  },
  "endtest": {
@@ -184,15 +182,15 @@
   "prices": []
  },
  "optics-framework": {
-  "hash": "ef0d7cf23b68234415be158f23c94fefe7af9d38d6ca82b8613f9905cfd648e4",
+  "hash": "1b1da9d6856853b7a1b20bd031842e6dc28c864655fc84b38ef4b2ba80db0c16",
   "prices": []
  },
  "agent-qa": {
-  "hash": "d68afd4f0f473cc3f42a5a712306dbebd92e185c3e5646898693265d984f3e79",
+  "hash": "20ba2904b36b7d44fa665d0df2f23b96239cae827b903cb7f045386e7f5cfcc2",
   "prices": []
  },
  "autify-aximo": {
-  "hash": "ad3e4788703a0bf6395febb8c32c57a49d8a697a253d182b551138b4c4ba8c80",
+  "hash": "3787972a00be36485941fbf67b1cf07dddce63da29ce1987cbeeeb6fead04605",
   "prices": [
    "$120 / mo",
    "$450 / mo",
@@ -241,7 +239,7 @@
   ]
  },
  "rainforest-qa": {
-  "hash": "5a185fbb92148214d6363d86ca72e8de35647f7b0e6f13c5b19d922a746b129a",
+  "hash": "57c7d02801b0485673374d0b882880cece358da828a35232142fbd8aac718bdb",
   "prices": []
  },
  "autosana": {
@@ -354,7 +352,7 @@
   ]
  },
  "robonito": {
-  "hash": "ba582cee6d4d96799a519c0179ebe0c3970f3397c4d3e70782def6ae046730b6",
+  "hash": "b44ba5dee3efe16f074701e07a08d2a18692473c37e6445435c9f2c0b0ca5149",
   "prices": [
    "$199/mo",
    "$66 / mo",
@@ -466,7 +464,7 @@
   "prices": []
  },
  "mechasm": {
-  "hash": "53b96ae9d364711b1a5399005f5ba7ca9512fa908ddb2cae3ad149e04db6bbef",
+  "hash": "7439a61096f2d07521e605147e4a5f558dc7e7a26d0dc5b06a6bf9f0ad93f1d0",
   "prices": [
    "$5,419 / mo"
   ]
@@ -489,7 +487,7 @@
   "prices": []
  },
  "testronaut": {
-  "hash": "f1059842d1fefdfb0f1fc25d9cfdd5932afdd75d31d4158690e7abf1f033427c",
+  "hash": "a3bdfbc5e59f26ead2d306d923562e08b2d8741a168e2f45b45596ceacc43efc",
   "prices": []
  },
  "gen2e": {
@@ -497,11 +495,15 @@
   "prices": []
  },
  "e2e": {
-  "hash": "08797f08d8ddeae31931ff4a5dedce8a290aa441f8c6d3fc3b2e2eaef03cf648",
+  "hash": "cba10f14a39b03492452a243e328b8503787f191ebeab47886b0f3c66098c544",
   "prices": []
  },
  "approxima-oss": {
   "hash": "40e08f8c340c2136a1a67675aa3ae5fa147268ee009cefe2941e536944a566e7",
+  "prices": []
+ },
+ "agentitest": {
+  "hash": "dec4d97d3b369384284ae74beeb83ac72cf38e3b240cac89c7a19623fe94fe87",
   "prices": []
  }
 }
