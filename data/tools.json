@@ -295,7 +295,8 @@
    "CI"
   ],
   "source": "https://keploy.io/pricing",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "Apache-2.0 (github.com/keploy/keploy, per GitHub license API 2026-12-06)"
  },
  {
   "slug": "playwright-mcp",
@@ -313,7 +314,8 @@
    "MCP clients"
   ],
   "source": "https://github.com/microsoft/playwright-mcp",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "Apache-2.0 (per GitHub license API 2026-12-06)"
  },
  {
   "slug": "stagehand",
@@ -331,7 +333,8 @@
    "Browserbase"
   ],
   "source": "https://github.com/browserbase/stagehand",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "MIT (per GitHub license API 2026-12-06)"
  },
  {
   "slug": "skyvern",
@@ -348,7 +351,8 @@
    "Playwright"
   ],
   "source": "https://github.com/Skyvern-AI/skyvern",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "AGPL-3.0 (per GitHub license API 2026-12-06)"
  },
  {
   "slug": "browser-use",
@@ -366,7 +370,8 @@
    "LLM providers"
   ],
   "source": "https://github.com/browser-use/browser-use",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "MIT (per GitHub license API 2026-12-06)"
  },
  {
   "slug": "midscene",
@@ -389,7 +394,8 @@
    "YAML test cases"
   ],
   "source": "https://github.com/web-infra-dev/midscene",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "MIT (github.com/web-infra-dev/midscene, per GitHub license API 2026-12-06)"
  },
  {
   "slug": "shortest",
@@ -409,7 +415,8 @@
    "Mailosaur"
   ],
   "source": "https://github.com/antiwork/shortest",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "MIT (per GitHub license API 2026-12-06)"
  },
  {
   "slug": "qa-tech",
@@ -476,7 +483,8 @@
    "Java"
   ],
   "source": "https://github.com/alumnium-hq/alumnium",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "MIT (github.com/alumnium-hq/alumnium, per GitHub license API 2026-12-06)"
  },
  {
   "slug": "testzeus-hercules",
@@ -490,7 +498,7 @@
    "accessibility",
    "visual"
   ],
-  "pricing": "Free (AGPL-3.0); needs your own LLM API key",
+  "pricing": "Free (Apache-2.0); needs your own LLM API key",
   "free_tier": true,
   "open_source": true,
   "integrations": [
@@ -500,7 +508,8 @@
    "CI/CD"
   ],
   "source": "https://github.com/test-zeus-ai/testzeus-hercules",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "Apache-2.0 (relicensed from AGPL-3.0 in upstream commit 16a311f, 2026-12-02; GitHub license API 2026-12-06)"
  },
  {
   "slug": "arbigent",
@@ -524,7 +533,8 @@
    "Android Studio Journeys XML"
   ],
   "source": "https://github.com/takahirom/arbigent",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "Apache-2.0 (per GitHub license API 2026-12-06)"
  },
  {
   "slug": "testdriver",
@@ -705,7 +715,8 @@
    "Claude Sonnet 4 / Qwen-2.5VL 72B (bring your own model)"
   ],
   "source": "https://github.com/magnitudedev/browser-agent",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "Apache-2.0 (github.com/magnitudedev/browser-agent, per GitHub license API 2026-12-06)"
  },
  {
   "slug": "meticulous",
@@ -1084,7 +1095,8 @@
    "Hosted test inbox for email codes"
   ],
   "source": "https://optestra.com/pricing/",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "MIT (open-source engine, per the category text taken from optestra.com; no repository checked)"
  },
  {
   "slug": "sanitycheck",
@@ -1556,7 +1568,8 @@
    "OpenCode"
   ],
   "source": "https://playwright.dev/docs/test-agents",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "Apache-2.0 (Playwright, github.com/microsoft/playwright, per GitHub license API 2026-12-06)"
  },
  {
   "slug": "parasoft-selenic",
@@ -1701,7 +1714,8 @@
    "Cloud MCP"
   ],
   "source": "https://www.cypress.io/pricing",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "MIT (test runner, github.com/cypress-io/cypress, per GitHub license API 2026-12-06; Cypress Cloud is commercial)"
  },
  {
   "slug": "mobot",
@@ -1924,7 +1938,8 @@
    "Anthropic Claude"
   ],
   "source": "https://github.com/mission-testronaut/testronaut-cli",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "MIT (package.json license field; GitHub detects no LICENSE file)"
  },
  {
   "slug": "gen2e",
@@ -1944,7 +1959,8 @@
    "OpenAI-compatible endpoints"
   ],
   "source": "https://github.com/rhighs/gen2e",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "MIT (per GitHub license API 2026-12-06)"
  },
  {
   "slug": "e2e",
@@ -1964,7 +1980,8 @@
    "Bring-your-own model or API key"
   ],
   "source": "https://github.com/e2e-inc/e2e",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "Apache-2.0 (github.com/e2e-inc/e2e, per GitHub license API 2026-12-06)"
  },
  {
   "slug": "approxima-oss",
@@ -1986,6 +2003,7 @@
    "S3-compatible storage"
   ],
   "source": "https://github.com/Approxima-AI/Approxima-OSS",
-  "last_checked": "2026-12-05"
+  "last_checked": "2026-12-05",
+  "license": "MIT (github.com/Approxima-AI/Approxima-OSS, per GitHub license API 2026-12-06)"
  }
 ]
