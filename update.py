@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Re-check each tool's source page; log content changes; rebuild. Cron: 0 6 * * 1 python3 /workspace/agentqa/update.py"""
+"""Re-check each tool's source page, log price changes, rebuild the site. Run by .github/workflows/pages.yml."""
 import json,hashlib,re,os,urllib.request,datetime,subprocess
 R=os.path.dirname(os.path.abspath(__file__));P=f'{R}/data'
 D=json.load(open(f'{P}/tools.json'));H=json.load(open(f'{P}/hashes.json')) if os.path.exists(f'{P}/hashes.json') else {}
@@ -18,4 +18,4 @@ for t in D:
     H[t['slug']]={'hash':h,'prices':prices};t['last_checked']=today
   except Exception as ex: print('fail',t['slug'],ex)
 for n,o in ((f'{P}/tools.json',D),(f'{P}/hashes.json',H),(f'{P}/changes.json',C)): json.dump(o,open(n,'w'),indent=1)
-subprocess.run(['python3',f'{R}/build.py'])
+subprocess.run(['python3',f'{R}/build.py'],check=True)
