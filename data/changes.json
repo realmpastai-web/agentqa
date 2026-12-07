@@ -4876,5 +4876,101 @@
   "name": "Rainforest QA",
   "what": "page content changed",
   "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "Momentic",
+  "what": "page content changed",
+  "url": "https://momentic.ai/pricing"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "Stagehand",
+  "what": "page content changed",
+  "url": "https://github.com/browserbase/stagehand"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "Skyvern",
+  "what": "page content changed",
+  "url": "https://github.com/Skyvern-AI/skyvern"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "Browser Use",
+  "what": "page content changed",
+  "url": "https://github.com/browser-use/browser-use"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "TestZeus Hercules",
+  "what": "page content changed",
+  "url": "https://github.com/test-zeus-ai/testzeus-hercules"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "Optics Framework",
+  "what": "page content changed",
+  "url": "https://github.com/mozarkai/optics-framework"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "TestWatch",
+  "what": "page content changed",
+  "url": "https://testwatch.dev/pricing"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "Wopee.io",
+  "what": "page content changed",
+  "url": "https://wopee.io/pricing"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "Mechasm",
+  "what": "page content changed",
+  "url": "https://mechasm.ai/pricing"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "Outqube",
+  "what": "pricing figures changed: $0/mo, $1,500/mo, $134/mo, $149/mo, $428/mo, $44/mo, $475/mo, $49/mo",
+  "url": "https://outqube.com/pricing"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "Composal Verify",
+  "what": "page content changed",
+  "url": "https://composal.com/docs/verify"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "gen2e",
+  "what": "page content changed",
+  "url": "https://github.com/rhighs/gen2e"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-07",
+  "name": "AgentiTest",
+  "what": "page content changed",
+  "url": "https://github.com/kweinmeister/agentitest"
  }
 ]
