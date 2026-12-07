@@ -86,19 +86,19 @@
   ]
  },
  "playwright-mcp": {
-  "hash": "14b67733dcef45d4015a0c2db8719d0ff1bac14fc13ca934881a8f5a36b61354",
+  "hash": "80f6d66aa45ff3e8500d45a13ec9ef2ae6cb983c13791c1a17d918bfde7e3239",
   "prices": []
  },
  "stagehand": {
-  "hash": "3b0e4e30b6523417518bdf129bd3426b4a903bef3011985079c2a0d9a48cd718",
+  "hash": "cba4fc29207900450d2df4b4de230074350b442a27998c9253ab5417be9e6a9f",
   "prices": []
  },
  "skyvern": {
-  "hash": "e8742c34d72d2bf88457b8912dc6116fd319bb2606e283cbeab4ad8323994ee0",
+  "hash": "8af0725875c48c720fa56da837b0cd6d68e406db073a4bc7629e8b8858a95c73",
   "prices": []
  },
  "browser-use": {
-  "hash": "aa04781807b23308c434a665023f770cceb188d7274f4b21d8f8c5b73752c263",
+  "hash": "a95f7956d961c90163646f30d4c7fff99db45805a67cabaf809bf28da9879ce7",
   "prices": []
  },
  "testrigor": {
@@ -110,7 +110,7 @@
   "prices": []
  },
  "midscene": {
-  "hash": "3143f859e496f2388842e464fd3fc1ae72338286016252623524b8363761d107",
+  "hash": "2245aba625ae1a7ded68feb463d1b301b306466938dcc05a7f7351f83cd6aab3",
   "prices": []
  },
  "shortest": {
@@ -132,7 +132,7 @@
   "prices": []
  },
  "testzeus-hercules": {
-  "hash": "f76ab73fe7c0ec19191474a5027f05bc5a03f170d7eb27dbbf385226cf47dc68",
+  "hash": "baabb9d21cd7daec548401f1505702777eaeb076e48d97f9150a28f2bb3f92a3",
   "prices": []
  },
  "arbigent": {
@@ -148,7 +148,7 @@
   "prices": []
  },
  "testerarmy-e2e": {
-  "hash": "2a1eaf49b5487d3fe50b1645e7bfa21ae1757141b5f38d5f6e0905e37b9f4ec2",
+  "hash": "cb02897faababd42af99d6871a1655c8b7f31322118c6cbeaabd9cf3dd2f7fc5",
   "prices": []
  },
  "endtest": {
@@ -184,11 +184,11 @@
   "prices": []
  },
  "optics-framework": {
-  "hash": "488f669bfeec9838bf8c6162baa130ecaf3764af4dddc2adb0546870b6af3f69",
+  "hash": "64b49532ea83bda09970cf46a4d217e8fb1dac0b7c1dc595194c856b16c5cebb",
   "prices": []
  },
  "agent-qa": {
-  "hash": "20ba2904b36b7d44fa665d0df2f23b96239cae827b903cb7f045386e7f5cfcc2",
+  "hash": "b689351293b9da4494e90c8ce49c406f43dd80e4f121cb479fcbea62cc37a518",
   "prices": []
  },
  "autify-aximo": {
@@ -369,7 +369,7 @@
   ]
  },
  "wopee-io": {
-  "hash": "22ddfd532645a3405922e2df5fc7a48f0a486ee5ec55f865e569ec0b63be65e4",
+  "hash": "31a97f483eedf202090e346d3c3b38b555d0492a8f4848c4bf798c28ed002c7f",
   "prices": []
  },
  "bugabase": {
@@ -444,7 +444,7 @@
   ]
  },
  "drizz": {
-  "hash": "088c72adacdbaa5d53eb8452186bde92ff0153b8730c872a4a1066c156f85d86",
+  "hash": "9f4dc775d2a562daf9f437301429362ed561b456633e2af43f275ca81b219216",
   "prices": [
    "$49 / mo"
   ]
@@ -497,7 +497,7 @@
   "prices": []
  },
  "e2e": {
-  "hash": "2a1eaf49b5487d3fe50b1645e7bfa21ae1757141b5f38d5f6e0905e37b9f4ec2",
+  "hash": "cb02897faababd42af99d6871a1655c8b7f31322118c6cbeaabd9cf3dd2f7fc5",
   "prices": []
  },
  "approxima-oss": {
