@@ -5170,5 +5170,11 @@
   "name": "e2e",
   "what": "page content changed",
   "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-08",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
  }
 ]
