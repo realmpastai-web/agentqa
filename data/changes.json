@@ -5314,5 +5314,143 @@
   "name": "Rainforest QA",
   "what": "page content changed",
   "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Momentic",
+  "what": "page content changed",
+  "url": "https://momentic.ai/pricing"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "mabl",
+  "what": "page content changed",
+  "url": "https://www.mabl.com/pricing"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "TestMu AI (formerly LambdaTest)",
+  "what": "page content changed",
+  "url": "https://www.testmu.ai/pricing"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Autonoma",
+  "what": "page content changed",
+  "url": "https://github.com/Autonoma-AI/autonoma"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Functionize",
+  "what": "page content changed",
+  "url": "https://www.functionize.com/pricing"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Keploy",
+  "what": "page content changed",
+  "url": "https://keploy.io/pricing"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Playwright MCP",
+  "what": "page content changed",
+  "url": "https://github.com/microsoft/playwright-mcp"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Stagehand",
+  "what": "page content changed",
+  "url": "https://github.com/browserbase/stagehand"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Skyvern",
+  "what": "page content changed",
+  "url": "https://github.com/Skyvern-AI/skyvern"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Browser Use",
+  "what": "page content changed",
+  "url": "https://github.com/browser-use/browser-use"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Midscene.js",
+  "what": "page content changed",
+  "url": "https://github.com/web-infra-dev/midscene"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "QA.tech",
+  "what": "page content changed",
+  "url": "https://qa.tech/pricing"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "TestZeus Hercules",
+  "what": "page content changed",
+  "url": "https://github.com/test-zeus-ai/testzeus-hercules"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Optics Framework",
+  "what": "page content changed",
+  "url": "https://github.com/mozarkai/optics-framework"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "agent-qa (vostride)",
+  "what": "page content changed",
+  "url": "https://github.com/vostride/agent-qa"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "AnyTest",
+  "what": "pricing figures changed: $29 / mo, $59 / mo",
+  "url": "https://anytest.dev/"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Tricentis Tosca",
+  "what": "page content changed",
+  "url": "https://www.tricentis.com/products/automate-continuous-testing-tosca"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Testim (Tricentis)",
+  "what": "page content changed",
+  "url": "https://www.testim.io/pricing/"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Outqube",
+  "what": "page content changed",
+  "url": "https://outqube.com/pricing"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-10",
+  "name": "Atalanta",
+  "what": "page content changed",
+  "url": "https://github.com/atalantahq/atalanta"
  }
 ]
