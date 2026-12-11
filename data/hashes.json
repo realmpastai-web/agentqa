@@ -59,8 +59,10 @@
   "prices": []
  },
  "applitools": {
-  "hash": "f4a7709c00e645f9ae7d8eadfda6ff76ded171bf3502861ecf70ef31775b43f4",
-  "prices": []
+  "hash": "ba6803bd8c1896861440e8b4a4ef08ff72a4309698e5aa88e31bba460a2c0085",
+  "prices": [
+   "$667 / mo"
+  ]
  },
  "reflect": {
   "hash": "d619ec9f489f3d0c35fd798f750963824e6d0412e4742aee0e80082463b6b93e",
@@ -89,7 +91,7 @@
   "prices": []
  },
  "skyvern": {
-  "hash": "1888287ee41cef868ca78b07aaa4dd353b580d286e6d0c8cbb11600d89973508",
+  "hash": "d4727d80ded477c0269f77f42e53e5182ac83b47366664bff74197e3eb2111b7",
   "prices": []
  },
  "browser-use": {
@@ -105,7 +107,7 @@
   "prices": []
  },
  "midscene": {
-  "hash": "7833badfda397b91b6cae633c784b6b653da93f3d6d5438ea2684b37cce86177",
+  "hash": "7602fb81e95f6f35d1cfda139376c5021e0082c1dcb7e5438221f708291aa676",
   "prices": []
  },
  "shortest": {
@@ -239,7 +241,7 @@
   ]
  },
  "rainforest-qa": {
-  "hash": "57c7d02801b0485673374d0b882880cece358da828a35232142fbd8aac718bdb",
+  "hash": "5a185fbb92148214d6363d86ca72e8de35647f7b0e6f13c5b19d922a746b129a",
   "prices": []
  },
  "autosana": {
