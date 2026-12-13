@@ -5836,5 +5836,17 @@
   "name": "AgentiTest",
   "what": "page content changed",
   "url": "https://github.com/kweinmeister/agentitest"
+ },
+ {
+  "date": "2026-12-13",
+  "name": "Applitools",
+  "what": "pricing figures changed: $667 / mo",
+  "url": "https://applitools.com/pricing/"
+ },
+ {
+  "date": "2026-12-13",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
  }
 ]
