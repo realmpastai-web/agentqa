@@ -1,6 +1,6 @@
 {
  "momentic": {
-  "hash": "230dc76aaeee9c747160ce6330eae7efc58516a5825eab71d6dc07dc99affb85",
+  "hash": "eebbcb076fe24884cec7383bc6906acc7a2a4e044b8685e50e39bb757fad1155",
   "prices": [
    "$0 / mo",
    "$50 / mo",
@@ -8,7 +8,7 @@
   ]
  },
  "mabl": {
-  "hash": "30892eb96d7894746f88dda87e6ecdbad05bbc314d766f33ef4092ae326bc5dd",
+  "hash": "a79014b6a8334a0db50e49d47666dc1089f233f1025cc70bda22ad6194293bad",
   "prices": []
  },
  "katalon": {
@@ -20,7 +20,7 @@
   "prices": []
  },
  "testmu-ai": {
-  "hash": "2ef30c6a5fb30aaa43539eca04a4f915f96731a8726784ae47265f4436840f44",
+  "hash": "7e286898da667ba001019e089f5107c0134804ff73c6ac8ad25e65e462f2b670",
   "prices": [
    "$103/mo",
    "$139 /mo",
@@ -55,11 +55,11 @@
   "prices": []
  },
  "functionize": {
-  "hash": "ab0f2e0d1b30aca3fe0e0b5558219ffbcdb0055521818c1a46e059a4e2b7ea0d",
+  "hash": "60aa4a8d07f0871a89547b74420942d86a531320f73286b190054f3aeffff577",
   "prices": []
  },
  "applitools": {
-  "hash": "ba6803bd8c1896861440e8b4a4ef08ff72a4309698e5aa88e31bba460a2c0085",
+  "hash": "bd87196385edfd70f516f971074bfa4613d87a09d7286f2b25a11cb318489622",
   "prices": [
    "$667 / mo"
   ]
@@ -83,23 +83,23 @@
   ]
  },
  "playwright-mcp": {
-  "hash": "5592d3d917a84fe7646d298b5ce4abde68f867d17f498b70f1e94b5e7e1a46e6",
+  "hash": "f2176a3c1c782c7c1f193092d26ce0e4c855234f2aced8ace9e7238ce5767af1",
   "prices": []
  },
  "stagehand": {
-  "hash": "106ba88a8459ad9a118e86057b052b83bdf85ae64de8c38d45c12222936f276e",
+  "hash": "00b57c605c0f7481513840e5ef1c004708f62fd25e4439ba11ba3220785e57e6",
   "prices": []
  },
  "skyvern": {
-  "hash": "51cbc30a03c108b30f24ef320718e3526262233d33d251a1a54fe268a9f67ee9",
+  "hash": "d69933a7687ad41f138df60514291448a3b91c94d070ef40c19b4a5a69428271",
   "prices": []
  },
  "browser-use": {
-  "hash": "d8bc146c73a52463c7825a981ad6d5f3e0b73a5497eeedebde01761b552cd47f",
+  "hash": "9e9e848e1f9128700d682d4839a74cae08f93587ce75fed5139e73872f22b297",
   "prices": []
  },
  "testrigor": {
-  "hash": "e267aad739fef182993fd894bd9b50854a8f82634cfef3117f3d809cde8ad829",
+  "hash": "c1b9dd4d88e14b25198c64eef6946e9414b46e379d7a9e2c9e6d1d386eecf25a",
   "prices": []
  },
  "autonoma": {
@@ -107,7 +107,7 @@
   "prices": []
  },
  "midscene": {
-  "hash": "783a62282d31bb3ae2c9ddc948d2f595093a9ea5c8392b86824eeb4afff4c5a4",
+  "hash": "53c0dd46952125f2b3669e99c7e3df16ba798ddcfb19c8bd626194bcb028a2e3",
   "prices": []
  },
  "shortest": {
@@ -137,7 +137,7 @@
   "prices": []
  },
  "testdriver": {
-  "hash": "841c9392dac4acd1dbd0c62fd6090456f272e53b568759fcbbc576bf2dc3dd0d",
+  "hash": "1ad06e2486ba6840fa57271804a6ef68f8cc2f14d6e8af2c7e2f72f5a9174e87",
   "prices": []
  },
  "maestro": {
@@ -145,7 +145,7 @@
   "prices": []
  },
  "testerarmy-e2e": {
-  "hash": "455ef6450c683c2c6805309d4f4522740ab1332770462fa386f2f1e8f5f46022",
+  "hash": "6e9d0c3b7ef19a92557d7e67a307f0d7e3e32b95a60928574fab8318d8640524",
   "prices": []
  },
  "endtest": {
@@ -180,7 +180,7 @@
   "prices": []
  },
  "optics-framework": {
-  "hash": "80312a87a4e216a89ed8ea2e9dd5c8dc568949e7e9d59fd9fd8c6a4ea02bb2a5",
+  "hash": "1d33a1354b2277e1ff580f708bb13359cd856e31648bc91559d1806b91f066db",
   "prices": []
  },
  "agent-qa": {
@@ -240,7 +240,7 @@
   ]
  },
  "rainforest-qa": {
-  "hash": "5a185fbb92148214d6363d86ca72e8de35647f7b0e6f13c5b19d922a746b129a",
+  "hash": "57c7d02801b0485673374d0b882880cece358da828a35232142fbd8aac718bdb",
   "prices": []
  },
  "autosana": {
@@ -277,7 +277,7 @@
   "prices": []
  },
  "askui": {
-  "hash": "8b522cc3c013e00e935dc62507c27a2b16662d55249b7245e4c18652811f4b3b",
+  "hash": "f16dfdf7996201081abae87fba1d3c0e06c45eb869609047605e45f99ecb3566",
   "prices": []
  },
  "testwatch": {
@@ -496,7 +496,7 @@
   "prices": []
  },
  "e2e": {
-  "hash": "455ef6450c683c2c6805309d4f4522740ab1332770462fa386f2f1e8f5f46022",
+  "hash": "6e9d0c3b7ef19a92557d7e67a307f0d7e3e32b95a60928574fab8318d8640524",
   "prices": []
  },
  "approxima-oss": {
@@ -531,7 +531,7 @@
   "prices": []
  },
  "flowproof": {
-  "hash": "9f6cc9ec608cbf529c3c1baa57991150c72bf08deb32c181a4774113e3b527aa",
+  "hash": "bc7f995cf9513c081187d13c6a199f35de0e30a6039e178d42cd27bcc87f98d9",
   "prices": []
  },
  "finalrun": {
@@ -563,11 +563,19 @@
   "prices": []
  },
  "mobile-agent-testers": {
-  "hash": "88ef6c70faa5c56289129f918eccf677aa5e0816cabb698da55e1cb2b35ed7ef",
+  "hash": "a5c258d6e1c01a9a2968ec22d952ab3d8f338c87b95daaee7155906186e20e33",
   "prices": []
  },
  "testpilot": {
   "hash": "8ff23d594c0136ada3f7d8f2778a05d719fdb91e0b20aea0311a765cd0fe520a",
+  "prices": []
+ },
+ "sageox-attest": {
+  "hash": "f6b9585c313fb378b774bbac62cc22edc1430cdcbf3ec7c6318e4e50a1efbaf9",
+  "prices": []
+ },
+ "tamesu": {
+  "hash": "911b7565215ec5296bb53bc15fff1c40fa5deb934bff8031667893459796226b",
   "prices": []
  }
 }
