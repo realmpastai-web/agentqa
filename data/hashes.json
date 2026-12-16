@@ -89,7 +89,7 @@
   "prices": []
  },
  "stagehand": {
-  "hash": "a6f9761caeb14b25c48ad118d81653e9f173dadcb031daa29ca029ec36927c79",
+  "hash": "0e3a9e6b59da6ac57907b150ce6bd9b5cfa9d1cfe3b5111dcfd132e8d11a8d12",
   "prices": []
  },
  "skyvern": {
@@ -244,7 +244,7 @@
   ]
  },
  "rainforest-qa": {
-  "hash": "57c7d02801b0485673374d0b882880cece358da828a35232142fbd8aac718bdb",
+  "hash": "5a185fbb92148214d6363d86ca72e8de35647f7b0e6f13c5b19d922a746b129a",
   "prices": []
  },
  "autosana": {
@@ -402,7 +402,7 @@
   "prices": []
  },
  "parasoft-selenic": {
-  "hash": "031f9f24d3884b45d8c992a89b96353af8638f094e44e22b69bbf6e829794f09",
+  "hash": "b1fb35446489e6cf2b2b1a1db3d862f2b28dc8f183e97c173c6988529b37786d",
   "prices": []
  },
  "accelq": {

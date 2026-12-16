@@ -6352,5 +6352,23 @@
   "name": "Attest (SageOx)",
   "what": "page content changed",
   "url": "https://github.com/sageox/attest"
+ },
+ {
+  "date": "2026-12-16",
+  "name": "Stagehand",
+  "what": "page content changed",
+  "url": "https://github.com/browserbase/stagehand"
+ },
+ {
+  "date": "2026-12-16",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-16",
+  "name": "Parasoft Selenic",
+  "what": "page content changed",
+  "url": "https://www.parasoft.com/products/parasoft-selenic/"
  }
 ]
