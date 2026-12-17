@@ -6370,5 +6370,203 @@
   "name": "Parasoft Selenic",
   "what": "page content changed",
   "url": "https://www.parasoft.com/products/parasoft-selenic/"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Momentic",
+  "what": "page content changed",
+  "url": "https://momentic.ai/pricing"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "testRigor",
+  "what": "page content changed",
+  "url": "https://testrigor.com/sign-up/"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "TestMu AI (formerly LambdaTest)",
+  "what": "page content changed",
+  "url": "https://www.testmu.ai/pricing"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Autonoma",
+  "what": "page content changed",
+  "url": "https://github.com/Autonoma-AI/autonoma"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Qodex",
+  "what": "page content changed",
+  "url": "https://qodex.ai/pricing"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Applitools",
+  "what": "pricing figures changed: ",
+  "url": "https://applitools.com/pricing/"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Keploy",
+  "what": "page content changed",
+  "url": "https://keploy.io/pricing"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Playwright MCP",
+  "what": "page content changed",
+  "url": "https://github.com/microsoft/playwright-mcp"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Stagehand",
+  "what": "page content changed",
+  "url": "https://github.com/browserbase/stagehand"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Skyvern",
+  "what": "page content changed",
+  "url": "https://github.com/Skyvern-AI/skyvern"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Browser Use",
+  "what": "page content changed",
+  "url": "https://github.com/browser-use/browser-use"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Midscene.js",
+  "what": "page content changed",
+  "url": "https://github.com/web-infra-dev/midscene"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "QA.tech",
+  "what": "page content changed",
+  "url": "https://qa.tech/pricing"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Alumnium",
+  "what": "page content changed",
+  "url": "https://github.com/alumnium-hq/alumnium"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Arbigent",
+  "what": "page content changed",
+  "url": "https://github.com/takahirom/arbigent"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Magnitude",
+  "what": "page content changed",
+  "url": "https://github.com/magnitudedev/browser-agent"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Optics Framework",
+  "what": "page content changed",
+  "url": "https://github.com/mozarkai/optics-framework"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "agent-qa (vostride)",
+  "what": "page content changed",
+  "url": "https://github.com/vostride/agent-qa"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Autify Aximo",
+  "what": "page content changed",
+  "url": "https://autify.com/pricing"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Parasoft Selenic",
+  "what": "page content changed",
+  "url": "https://www.parasoft.com/products/parasoft-selenic/"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Cypress Cloud (Cypress)",
+  "what": "page content changed",
+  "url": "https://www.cypress.io/pricing"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "TestDino",
+  "what": "page content changed",
+  "url": "https://www.testdino.com/pricing"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Testronaut CLI",
+  "what": "page content changed",
+  "url": "https://github.com/mission-testronaut/testronaut-cli"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "flowproof (Automators)",
+  "what": "page content changed",
+  "url": "https://github.com/automators-com/flowproof"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "FinalRun Agent (finalrun-agent)",
+  "what": "page content changed",
+  "url": "https://github.com/droid-ash/finalrun-agent"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Planwright (planwright-e2e)",
+  "what": "page content changed",
+  "url": "https://github.com/YoavAlro/planwright"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "mobile-agent-testers (pierridotite)",
+  "what": "page content changed",
+  "url": "https://github.com/pierridotite/mobile-agent-testers"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "Attest (SageOx)",
+  "what": "page content changed",
+  "url": "https://github.com/sageox/attest"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "tamesu (xavidop)",
+  "what": "page content changed",
+  "url": "https://github.com/xavidop/tamesu"
+ },
+ {
+  "date": "2026-12-17",
+  "name": "QA-Core (qa-core-agent)",
+  "what": "page content changed",
+  "url": "https://github.com/sprintsynergyio/qa-core-agent"
  }
 ]
