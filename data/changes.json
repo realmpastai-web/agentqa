@@ -6730,5 +6730,23 @@
   "name": "git-qa (meta-taro)",
   "what": "page content changed",
   "url": "https://github.com/meta-taro/git-qa"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Applitools",
+  "what": "pricing figures changed: $667 / mo",
+  "url": "https://applitools.com/pricing/"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Attest (SageOx)",
+  "what": "page content changed",
+  "url": "https://github.com/sageox/attest"
  }
 ]
