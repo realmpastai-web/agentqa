@@ -6580,5 +6580,155 @@
   "name": "Parasoft Selenic",
   "what": "page content changed",
   "url": "https://www.parasoft.com/products/parasoft-selenic/"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Momentic",
+  "what": "page content changed",
+  "url": "https://momentic.ai/pricing"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "TestMu AI (formerly LambdaTest)",
+  "what": "page content changed",
+  "url": "https://www.testmu.ai/pricing"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Autonoma",
+  "what": "page content changed",
+  "url": "https://github.com/Autonoma-AI/autonoma"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Playwright MCP",
+  "what": "page content changed",
+  "url": "https://github.com/microsoft/playwright-mcp"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Stagehand",
+  "what": "page content changed",
+  "url": "https://github.com/browserbase/stagehand"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Skyvern",
+  "what": "page content changed",
+  "url": "https://github.com/Skyvern-AI/skyvern"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Browser Use",
+  "what": "page content changed",
+  "url": "https://github.com/browser-use/browser-use"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Midscene.js",
+  "what": "page content changed",
+  "url": "https://github.com/web-infra-dev/midscene"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Alumnium",
+  "what": "page content changed",
+  "url": "https://github.com/alumnium-hq/alumnium"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "TestZeus Hercules",
+  "what": "page content changed",
+  "url": "https://github.com/test-zeus-ai/testzeus-hercules"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Meticulous",
+  "what": "page content changed",
+  "url": "https://www.meticulous.ai"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Optics Framework",
+  "what": "page content changed",
+  "url": "https://github.com/mozarkai/optics-framework"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "agent-qa (vostride)",
+  "what": "page content changed",
+  "url": "https://github.com/vostride/agent-qa"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "TestDino",
+  "what": "page content changed",
+  "url": "https://www.testdino.com/pricing"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Testronaut CLI",
+  "what": "page content changed",
+  "url": "https://github.com/mission-testronaut/testronaut-cli"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "flowproof (Automators)",
+  "what": "page content changed",
+  "url": "https://github.com/automators-com/flowproof"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "FinalRun Agent (finalrun-agent)",
+  "what": "page content changed",
+  "url": "https://github.com/droid-ash/finalrun-agent"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Sorify",
+  "what": "page content changed",
+  "url": "https://github.com/rakutentech/sorify"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "mobile-agent-testers (pierridotite)",
+  "what": "page content changed",
+  "url": "https://github.com/pierridotite/mobile-agent-testers"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "Attest (SageOx)",
+  "what": "page content changed",
+  "url": "https://github.com/sageox/attest"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "QAJev (Hanamori Labs)",
+  "what": "page content changed",
+  "url": "https://github.com/HanamoriLabs/qajev"
+ },
+ {
+  "date": "2026-12-18",
+  "name": "git-qa (meta-taro)",
+  "what": "page content changed",
+  "url": "https://github.com/meta-taro/git-qa"
  }
 ]
