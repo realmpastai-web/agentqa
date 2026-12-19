@@ -6904,5 +6904,29 @@
   "name": "TEA - Test Engineer Anything (cipherTing)",
   "what": "page content changed",
   "url": "https://github.com/cipherTing/TEA"
+ },
+ {
+  "date": "2026-12-19",
+  "name": "Applitools",
+  "what": "pricing figures changed: ",
+  "url": "https://applitools.com/pricing/"
+ },
+ {
+  "date": "2026-12-19",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-19",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-19",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
  }
 ]

@@ -61,10 +61,8 @@
   "prices": []
  },
  "applitools": {
-  "hash": "bd87196385edfd70f516f971074bfa4613d87a09d7286f2b25a11cb318489622",
-  "prices": [
-   "$667 / mo"
-  ]
+  "hash": "f4a7709c00e645f9ae7d8eadfda6ff76ded171bf3502861ecf70ef31775b43f4",
+  "prices": []
  },
  "reflect": {
   "hash": "d619ec9f489f3d0c35fd798f750963824e6d0412e4742aee0e80082463b6b93e",
@@ -149,7 +147,7 @@
   "prices": []
  },
  "testerarmy-e2e": {
-  "hash": "9e6cd68e4b23a7a5c4eb4e5439343ea9e18afeb01eaaa3818b6013e66e2b3bfa",
+  "hash": "e4fda07efa09ec177620f8e5b2cefe71e282b621516d03445092dd693c86a07d",
   "prices": []
  },
  "endtest": {
@@ -249,7 +247,7 @@
   ]
  },
  "rainforest-qa": {
-  "hash": "57c7d02801b0485673374d0b882880cece358da828a35232142fbd8aac718bdb",
+  "hash": "5a185fbb92148214d6363d86ca72e8de35647f7b0e6f13c5b19d922a746b129a",
   "prices": []
  },
  "autosana": {
@@ -511,7 +509,7 @@
   "prices": []
  },
  "e2e": {
-  "hash": "9e6cd68e4b23a7a5c4eb4e5439343ea9e18afeb01eaaa3818b6013e66e2b3bfa",
+  "hash": "e4fda07efa09ec177620f8e5b2cefe71e282b621516d03445092dd693c86a07d",
   "prices": []
  },
  "approxima-oss": {
