@@ -7024,5 +7024,11 @@
   "name": "web-agent-testers (pierridotite)",
   "what": "page content changed",
   "url": "https://github.com/pierridotite/web-agent-testers"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
  }
 ]
