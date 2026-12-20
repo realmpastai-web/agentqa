@@ -6928,5 +6928,101 @@
   "name": "e2e",
   "what": "page content changed",
   "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Applitools",
+  "what": "pricing figures changed: $667 / mo",
+  "url": "https://applitools.com/pricing/"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Playwright MCP",
+  "what": "page content changed",
+  "url": "https://github.com/microsoft/playwright-mcp"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Stagehand",
+  "what": "page content changed",
+  "url": "https://github.com/browserbase/stagehand"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Skyvern",
+  "what": "page content changed",
+  "url": "https://github.com/Skyvern-AI/skyvern"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Browser Use",
+  "what": "page content changed",
+  "url": "https://github.com/browser-use/browser-use"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Optics Framework",
+  "what": "page content changed",
+  "url": "https://github.com/mozarkai/optics-framework"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "agent-qa (vostride)",
+  "what": "page content changed",
+  "url": "https://github.com/vostride/agent-qa"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Autify Aximo",
+  "what": "page content changed",
+  "url": "https://autify.com/pricing"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Mechasm",
+  "what": "page content changed",
+  "url": "https://mechasm.ai/pricing"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "mobile-agent-testers (pierridotite)",
+  "what": "page content changed",
+  "url": "https://github.com/pierridotite/mobile-agent-testers"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "Attest (SageOx)",
+  "what": "page content changed",
+  "url": "https://github.com/sageox/attest"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "G9BrowserAgent (ImanKari)",
+  "what": "page content changed",
+  "url": "https://github.com/ImanKari/G9BrowserAgent"
+ },
+ {
+  "date": "2026-12-20",
+  "name": "web-agent-testers (pierridotite)",
+  "what": "page content changed",
+  "url": "https://github.com/pierridotite/web-agent-testers"
  }
 ]
