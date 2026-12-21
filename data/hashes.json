@@ -12,7 +12,7 @@
   "prices": []
  },
  "katalon": {
-  "hash": "9e1ae68002d5b118ee9bce86cfb40372ea2a88e3c2329a22b58ab8fc99940864",
+  "hash": "be1397b10d452fe05e8d8c60c97f88a8c29a7c2a524a55814b1ed55fee7b8bee",
   "prices": []
  },
  "browserstack-ai": {
@@ -85,7 +85,7 @@
   ]
  },
  "playwright-mcp": {
-  "hash": "9e4a4e9d7da29832138e3be3713857e8f6168636afa1f7b0cfec735394b64f0c",
+  "hash": "0e8c06fc2f6e41f847c0a26c072f52029c5d926ebcd11868175a5657f567c098",
   "prices": []
  },
  "stagehand": {
@@ -93,11 +93,11 @@
   "prices": []
  },
  "skyvern": {
-  "hash": "e0442a0c63b8229bbf00197128d000e8dcb98fde5b1a938dbf911f783868c5ce",
+  "hash": "48286a5f3900adf796b5db4086089fd112c048406906aca42fdca27448628142",
   "prices": []
  },
  "browser-use": {
-  "hash": "30930ef135c1193d249cee726d8aedd228d955680e6311c04f4f9a35c66bf73b",
+  "hash": "67711d4bfb8f04a99437e2cbf67af98046ae3a981968aeffb4e4e7832f387bf3",
   "prices": []
  },
  "testrigor": {
@@ -149,7 +149,7 @@
   "prices": []
  },
  "testerarmy-e2e": {
-  "hash": "acfd33888f5153e99d129bbae0fa44180a0fe7483e398afe565e4521231fda01",
+  "hash": "4f26f3fccb170544d4e37cb7f2fbda50ca4b94d1c0b6f68ec54c6b91affb5583",
   "prices": []
  },
  "endtest": {
@@ -184,7 +184,7 @@
   "prices": []
  },
  "optics-framework": {
-  "hash": "a1062302598153188d4ca04b138c0b7f63119f6ae2f1a4346cc5a3640d19ad7c",
+  "hash": "4f97d8c5875f7cb661001def28a09a15d6089c243373b42307986e4a2ce5c6e7",
   "prices": []
  },
  "agent-qa": {
@@ -511,7 +511,7 @@
   "prices": []
  },
  "e2e": {
-  "hash": "acfd33888f5153e99d129bbae0fa44180a0fe7483e398afe565e4521231fda01",
+  "hash": "4f26f3fccb170544d4e37cb7f2fbda50ca4b94d1c0b6f68ec54c6b91affb5583",
   "prices": []
  },
  "approxima-oss": {
@@ -586,7 +586,7 @@
   "prices": []
  },
  "sageox-attest": {
-  "hash": "b803b2a332f0d84621c7af3450cd156ebe727a859fe20d430915d8cac860d48d",
+  "hash": "dea838e69b5ca0fbaa8ae6ce7f0fbaca1722a5fd0a0f0ae4eaf138eff87ace56",
   "prices": []
  },
  "tamesu": {
@@ -618,7 +618,7 @@
   "prices": []
  },
  "web-agent-testers": {
-  "hash": "5cec8716410b4123ff04923e5ffdc7cb454676f912c49c84cce6390fc4421169",
+  "hash": "b51b74eac0504aef290f4014f62b2b5501997e50bb89f273743e76d5d3ce2164",
   "prices": []
  },
  "cairn": {
