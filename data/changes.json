@@ -7456,5 +7456,17 @@
   "name": "Chrome DevTools MCP (Chrome DevTools for agents)",
   "what": "page content changed",
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+ },
+ {
+  "date": "2026-12-22",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-22",
+  "name": "QA-Core (qa-core-agent)",
+  "what": "page content changed",
+  "url": "https://github.com/sprintsynergyio/qa-core-agent"
  }
 ]
