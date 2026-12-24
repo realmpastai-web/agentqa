@@ -7648,5 +7648,203 @@
   "name": "Rainforest QA",
   "what": "page content changed",
   "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Momentic",
+  "what": "page content changed",
+  "url": "https://momentic.ai/pricing"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "mabl",
+  "what": "page content changed",
+  "url": "https://www.mabl.com/pricing"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "TestMu AI (formerly LambdaTest)",
+  "what": "page content changed",
+  "url": "https://www.testmu.ai/pricing"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Keploy",
+  "what": "page content changed",
+  "url": "https://keploy.io/pricing"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Playwright MCP",
+  "what": "page content changed",
+  "url": "https://github.com/microsoft/playwright-mcp"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Stagehand",
+  "what": "page content changed",
+  "url": "https://github.com/browserbase/stagehand"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Skyvern",
+  "what": "page content changed",
+  "url": "https://github.com/Skyvern-AI/skyvern"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Browser Use",
+  "what": "page content changed",
+  "url": "https://github.com/browser-use/browser-use"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Midscene.js",
+  "what": "page content changed",
+  "url": "https://github.com/web-infra-dev/midscene"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "TestZeus Hercules",
+  "what": "page content changed",
+  "url": "https://github.com/test-zeus-ai/testzeus-hercules"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Optics Framework",
+  "what": "page content changed",
+  "url": "https://github.com/mozarkai/optics-framework"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "agent-qa (vostride)",
+  "what": "page content changed",
+  "url": "https://github.com/vostride/agent-qa"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "AnyTest",
+  "what": "page content changed",
+  "url": "https://anytest.dev/"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "BugsHunter",
+  "what": "page content changed",
+  "url": "https://bugshunter.ai/"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Composal Verify",
+  "what": "page content changed",
+  "url": "https://composal.com/docs/verify"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "AgentiTest",
+  "what": "page content changed",
+  "url": "https://github.com/kweinmeister/agentitest"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Holmes",
+  "what": "page content changed",
+  "url": "https://useholmes.com/"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "flowproof (Automators)",
+  "what": "page content changed",
+  "url": "https://github.com/automators-com/flowproof"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "FinalRun Agent (finalrun-agent)",
+  "what": "page content changed",
+  "url": "https://github.com/droid-ash/finalrun-agent"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "aidlc-testagent (aidlc-io)",
+  "what": "page content changed",
+  "url": "https://github.com/aidlc-io/aidlc-testagent"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "mobile-agent-testers (pierridotite)",
+  "what": "page content changed",
+  "url": "https://github.com/pierridotite/mobile-agent-testers"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "web-agent-testers (pierridotite)",
+  "what": "page content changed",
+  "url": "https://github.com/pierridotite/web-agent-testers"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Cairn (plune-ai; formerly Lex-Bot)",
+  "what": "page content changed",
+  "url": "https://github.com/plune-ai/cairn"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Agentic QE (agentic-qe, Agentic QE Fleet)",
+  "what": "page content changed",
+  "url": "https://github.com/proffesor-for-testing/agentic-qe"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "flutter-skill (ai-dashboad)",
+  "what": "page content changed",
+  "url": "https://github.com/ai-dashboad/flutter-skill"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Kane CLI (TestMu AI, formerly LambdaTest)",
+  "what": "page content changed",
+  "url": "https://github.com/LambdaTest/kane-cli"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Chrome DevTools MCP (Chrome DevTools for agents)",
+  "what": "page content changed",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "Tapsmith",
+  "what": "page content changed",
+  "url": "https://github.com/tapsmith/tapsmith"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "qualiow",
+  "what": "page content changed",
+  "url": "https://github.com/willcoliveira/qualiow-exploratory-testing-skills"
+ },
+ {
+  "date": "2026-12-24",
+  "name": "wardenIQ",
+  "what": "page content changed",
+  "url": "https://github.com/adlerqa/wardeniq"
  }
 ]
