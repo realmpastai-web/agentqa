@@ -8056,5 +8056,161 @@
   "name": "Rainforest QA",
   "what": "page content changed",
   "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Momentic",
+  "what": "page content changed",
+  "url": "https://momentic.ai/pricing"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "TestMu AI (formerly LambdaTest)",
+  "what": "page content changed",
+  "url": "https://www.testmu.ai/pricing"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Playwright MCP",
+  "what": "page content changed",
+  "url": "https://github.com/microsoft/playwright-mcp"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Stagehand",
+  "what": "page content changed",
+  "url": "https://github.com/browserbase/stagehand"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Skyvern",
+  "what": "page content changed",
+  "url": "https://github.com/Skyvern-AI/skyvern"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Browser Use",
+  "what": "page content changed",
+  "url": "https://github.com/browser-use/browser-use"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Midscene.js",
+  "what": "page content changed",
+  "url": "https://github.com/web-infra-dev/midscene"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "TestZeus Hercules",
+  "what": "page content changed",
+  "url": "https://github.com/test-zeus-ai/testzeus-hercules"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Arbigent",
+  "what": "page content changed",
+  "url": "https://github.com/takahirom/arbigent"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Optics Framework",
+  "what": "page content changed",
+  "url": "https://github.com/mozarkai/optics-framework"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "agent-qa (vostride)",
+  "what": "page content changed",
+  "url": "https://github.com/vostride/agent-qa"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "TestOptim AI",
+  "what": "page content changed",
+  "url": "https://www.testoptim.com/pricing"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Mechasm",
+  "what": "page content changed",
+  "url": "https://mechasm.ai/pricing"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "flowproof (Automators)",
+  "what": "page content changed",
+  "url": "https://github.com/automators-com/flowproof"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "attestqa",
+  "what": "page content changed",
+  "url": "https://github.com/javvadivijayprasad/attestqa"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "mobile-agent-testers (pierridotite)",
+  "what": "page content changed",
+  "url": "https://github.com/pierridotite/mobile-agent-testers"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "git-qa (meta-taro)",
+  "what": "page content changed",
+  "url": "https://github.com/meta-taro/git-qa"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "TEA - Test Engineer Anything (cipherTing)",
+  "what": "page content changed",
+  "url": "https://github.com/cipherTing/TEA"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "web-agent-testers (pierridotite)",
+  "what": "page content changed",
+  "url": "https://github.com/pierridotite/web-agent-testers"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Cairn (plune-ai; formerly Lex-Bot)",
+  "what": "page content changed",
+  "url": "https://github.com/plune-ai/cairn"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Agentic QE (agentic-qe, Agentic QE Fleet)",
+  "what": "page content changed",
+  "url": "https://github.com/proffesor-for-testing/agentic-qe"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Kane CLI (TestMu AI, formerly LambdaTest)",
+  "what": "page content changed",
+  "url": "https://github.com/LambdaTest/kane-cli"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Chrome DevTools MCP (Chrome DevTools for agents)",
+  "what": "page content changed",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
  }
 ]
