@@ -8212,5 +8212,11 @@
   "name": "Chrome DevTools MCP (Chrome DevTools for agents)",
   "what": "page content changed",
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
  }
 ]
