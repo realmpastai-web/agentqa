@@ -8422,5 +8422,17 @@
   "name": "Agentic QE (agentic-qe, Agentic QE Fleet)",
   "what": "page content changed",
   "url": "https://github.com/proffesor-for-testing/agentic-qe"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "Chrome DevTools MCP (Chrome DevTools for agents)",
+  "what": "page content changed",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "tapflow (jo-duchan)",
+  "what": "page content changed",
+  "url": "https://github.com/jo-duchan/tapflow"
  }
 ]
