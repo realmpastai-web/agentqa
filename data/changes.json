@@ -8410,5 +8410,17 @@
   "name": "agent-device (Callstack)",
   "what": "page content changed",
   "url": "https://github.com/callstack/agent-device"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "Agentic QE (agentic-qe, Agentic QE Fleet)",
+  "what": "page content changed",
+  "url": "https://github.com/proffesor-for-testing/agentic-qe"
  }
 ]
