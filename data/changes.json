@@ -8344,5 +8344,17 @@
   "name": "agent-device (Callstack)",
   "what": "page content changed",
   "url": "https://github.com/callstack/agent-device"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
  }
 ]
