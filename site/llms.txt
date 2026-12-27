@@ -2,7 +2,7 @@
 
 > Independent directory of AI test-automation tools and agents: pricing, free tiers, open-source status and integrations from vendor pages.
 
-AgentQA tracks 132 AI test-automation tools and agents. Each listing records category, test types, pricing, free tier, open-source status, integrations and the date the vendor or project page was last checked. '?' means a fact was not verified. There are no ratings or reviews.
+AgentQA tracks 134 AI test-automation tools and agents. Each listing records category, test types, pricing, free tier, open-source status, integrations and the date the vendor or project page was last checked. '?' means a fact was not verified. There are no ratings or reviews.
 
 ## Key pages
 
@@ -198,6 +198,8 @@ AgentQA tracks 132 AI test-automation tools and agents. Each listing records cat
 - [turtle (e2e-next)](https://agentqa.sanfire.in/tools/turtle.html)
 - [agent-device (Callstack)](https://agentqa.sanfire.in/tools/agent-device.html)
 - [Quern (quern-dev)](https://agentqa.sanfire.in/tools/quern.html)
+- [tapflow (jo-duchan)](https://agentqa.sanfire.in/tools/tapflow.html)
+- [Browser-Pilot (bp, kasonye)](https://agentqa.sanfire.in/tools/browser-pilot.html)
 
 ## Sponsor, submissions and contact
 

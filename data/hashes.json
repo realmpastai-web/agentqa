@@ -1,6 +1,6 @@
 {
  "momentic": {
-  "hash": "9a68048faaaf3f111bb8bbfcfac3edb46625ede2647650417cd9f54060cd922d",
+  "hash": "e220e9b74de435dc0d92f5577dbee068eb139ba9a7e28def2a81d0861cd5fd53",
   "prices": [
    "$0 / mo",
    "$50 / mo",
@@ -90,11 +90,11 @@
   "prices": []
  },
  "skyvern": {
-  "hash": "47ec704639635d4c1f8cb45359f4eeb959909106f75d3ec886065b054196393e",
+  "hash": "b691719eb606247f3319e91e17ae5c1ddadd851bc6e59e7e2e564559e408c83d",
   "prices": []
  },
  "browser-use": {
-  "hash": "34d8658d0ccf38501a7be299b4d9ce8ebd35bbde9dc7d936a64c10348b06b860",
+  "hash": "da5f7828e69b53f4049bc75558ac96e8d424687d8cd4cf64ab1b4c4534f98920",
   "prices": []
  },
  "testrigor": {
@@ -146,7 +146,7 @@
   "prices": []
  },
  "testerarmy-e2e": {
-  "hash": "06972c6e6ef0b726f1beff7dce1b323803864c3f8f2acaa42a88b822c8d26a39",
+  "hash": "c555213ad891394617609a0cd43c4ec8d7016de34a88a9aca3599d88ce110e72",
   "prices": []
  },
  "endtest": {
@@ -246,7 +246,7 @@
   ]
  },
  "rainforest-qa": {
-  "hash": "5a185fbb92148214d6363d86ca72e8de35647f7b0e6f13c5b19d922a746b129a",
+  "hash": "57c7d02801b0485673374d0b882880cece358da828a35232142fbd8aac718bdb",
   "prices": []
  },
  "autosana": {
@@ -508,7 +508,7 @@
   "prices": []
  },
  "e2e": {
-  "hash": "06972c6e6ef0b726f1beff7dce1b323803864c3f8f2acaa42a88b822c8d26a39",
+  "hash": "c555213ad891394617609a0cd43c4ec8d7016de34a88a9aca3599d88ce110e72",
   "prices": []
  },
  "approxima-oss": {
@@ -655,7 +655,7 @@
   "prices": []
  },
  "canary": {
-  "hash": "a07ace27dc1eee498deebedd780c31d7caf584eb0f7449744a18deb02cb0acfd",
+  "hash": "602a620d10ac18a0c24738ab7fa10cf79e7609a5217595a445eaaab527ad58c3",
   "prices": []
  },
  "nemo": {
@@ -671,11 +671,19 @@
   "prices": []
  },
  "agent-device": {
-  "hash": "006cfae6da27a99680094dc0807e4b9c31f55bfd94e44a34c27b43307e387561",
+  "hash": "c72be34c9403eed7877e8b50a305db55dae5cbcb1805a81446dd7bdd2482233b",
   "prices": []
  },
  "quern": {
   "hash": "16fb53967669070438f9730a4d9505ec75ae4e2e75b7822d745458c68eea7c70",
+  "prices": []
+ },
+ "tapflow": {
+  "hash": "b6d6dce69a6d31df0bc6fa2adb141a3581e0a8eab18b92f71de5a5f9f596ff57",
+  "prices": []
+ },
+ "browser-pilot": {
+  "hash": "53e4d7a78dc49f2fb238ce4ff8871461e5f36dba588c930df6a9bfe3c9d0d960",
   "prices": []
  }
 }

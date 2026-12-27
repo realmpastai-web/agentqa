@@ -2879,5 +2879,48 @@
   "source": "https://github.com/quern-dev/quern",
   "last_checked": "2026-12-27",
   "license": "Apache-2.0"
+ },
+ {
+  "slug": "tapflow",
+  "name": "tapflow (jo-duchan)",
+  "url": "https://github.com/jo-duchan/tapflow",
+  "category": "Open-source, self-hosted mobile app testing platform: run iOS simulators and Android emulators on Macs you own and let a team test builds in the browser, let AI agents (Claude Code, Codex or another MCP client) control the same devices through MCP while watching live, and save manual or AI-driven tests as reusable flows; 'tapflow flow run' replays flows in CI with no AI model and can write a JUnit report; 'tapflow flow import' converts Maestro flows",
+  "tests": [
+   "mobile apps on iOS simulators and Android emulators"
+  ],
+  "pricing": "Free (MIT, open source; self-hosted relay on macOS, Linux, Windows or Docker; Node.js 22.14 or newer; iOS agent needs an Apple silicon Mac with macOS 26 or 27 and Xcode 26 or 27; Android agent needs a Mac, Java and the Android SDK; README says builds, recordings and accounts stay on the relay host and tapflow has no cloud service)",
+  "free_tier": true,
+  "open_source": true,
+  "integrations": [
+   "MCP: Claude Code, Codex or another MCP client",
+   "Browser dashboard",
+   "CI flow replay with JUnit report",
+   "Maestro flow import",
+   "Docker"
+  ],
+  "source": "https://github.com/jo-duchan/tapflow",
+  "last_checked": "2026-12-27",
+  "license": "MIT"
+ },
+ {
+  "slug": "browser-pilot",
+  "name": "Browser-Pilot (bp, kasonye)",
+  "url": "https://github.com/kasonye/browser-pilot",
+  "category": "Open-source interactive browser automation and QA verification engine for AI coding agents, built on Chromium CDP and Firefox WebDriver BiDi without Playwright or Puppeteer; agents work in an Observe, Act, Verify loop through a CLI (bp) and a lean 6-tool MCP server (bp-mcp): semantic snapshots, actions, assertions including visual baseline diffs and download checks, network telemetry and mocks, and an HTML verification report or exported Playwright .spec.ts regression test",
+  "tests": [
+   "web apps in Chromium-family browsers (Chrome, Edge, Brave, Chromium) and Firefox (v129+)"
+  ],
+  "pricing": "Free (MIT, open source; installed by cloning the repository and building from source; requires Node.js 20.19.0 or newer and a local Chrome, Edge or Chromium)",
+  "free_tier": true,
+  "open_source": true,
+  "integrations": [
+   "GitHub Copilot, Claude Code, OpenAI Codex, OpenCode, Cursor, Antigravity",
+   "MCP server (bp-mcp)",
+   "CLI (bp)",
+   "Playwright .spec.ts export"
+  ],
+  "source": "https://github.com/kasonye/browser-pilot",
+  "last_checked": "2026-12-27",
+  "license": "MIT"
  }
 ]

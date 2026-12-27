@@ -8362,5 +8362,53 @@
   "name": "agent-device (Callstack)",
   "what": "page content changed",
   "url": "https://github.com/callstack/agent-device"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "Momentic",
+  "what": "page content changed",
+  "url": "https://momentic.ai/pricing"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "Skyvern",
+  "what": "page content changed",
+  "url": "https://github.com/Skyvern-AI/skyvern"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "Browser Use",
+  "what": "page content changed",
+  "url": "https://github.com/browser-use/browser-use"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "Canary (bop-clocktower)",
+  "what": "page content changed",
+  "url": "https://github.com/bop-clocktower/canary"
+ },
+ {
+  "date": "2026-12-27",
+  "name": "agent-device (Callstack)",
+  "what": "page content changed",
+  "url": "https://github.com/callstack/agent-device"
  }
 ]
