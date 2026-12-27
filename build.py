@@ -3,7 +3,7 @@ R=os.path.dirname(os.path.abspath(__file__));D=json.load(open(f'{R}/data/tools.j
 ch=json.load(open(f'{R}/data/changes.json')) if os.path.exists(f'{R}/data/changes.json') else []
 e=lambda s:html.escape(str(s))
 CSS="body{font:15px system-ui;max-width:1100px;margin:auto;padding:1em}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;padding:6px;text-align:left}nav a{margin-right:1em}.note{background:#f6f6f6;padding:.6em}"
-SITE='https://realmpastai-web.github.io/agentqa/'
+SITE='https://agentqa.sanfire.in/'
 DESC='Independent directory of AI test-automation tools and agents: pricing, free tiers, open-source status and integrations from vendor pages.'
 CONTACT='https://sanfire.in/contact.html';PROOFGATE='https://sanfire.in/proofgate'
 def ld(o):return '<script type="application/ld+json">'+json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+'</script>'
@@ -112,4 +112,5 @@ L+=["","## Sponsor, submissions and contact","",
 w('llms.txt','\n'.join(L))
 w('googled5324eca40acbf99.html','google-site-verification: googled5324eca40acbf99.html')  # Search Console
 w('robots.txt',f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
+w('CNAME','agentqa.sanfire.in\n')
 print('built',len(D),'tools,',len(G),'guide pages + sitemap')
