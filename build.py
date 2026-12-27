@@ -1,4 +1,4 @@
-import json,html,os,re
+import json,html,os,re,shutil
 R=os.path.dirname(os.path.abspath(__file__));D=json.load(open(f'{R}/data/tools.json'))
 ch=json.load(open(f'{R}/data/changes.json')) if os.path.exists(f'{R}/data/changes.json') else []
 e=lambda s:html.escape(str(s))
@@ -180,7 +180,7 @@ MARK='<span class="mark" aria-hidden="true">A<i>Q</i></span>'
 def page(t,b,p='',d='',path='',schema=None,nav=''):
   desc=d or DESC;url=SITE+path;title=f"{t} | AgentQA"
   og=(f"<meta property='og:title' content=\"{e(title)}\"><meta property='og:description' content=\"{e(desc)}\"><meta property='og:url' content=\"{e(url)}\">"
-      f"<meta property='og:type' content='website'><meta property='og:site_name' content='AgentQA'><meta name='twitter:card' content='summary'><meta name='twitter:title' content=\"{e(title)}\"><meta name='twitter:description' content=\"{e(desc)}\">")
+      f"<meta property='og:type' content='website'><meta property='og:site_name' content='AgentQA'><meta property='og:image' content='https://agentqa.sanfire.in/og-card.png'><meta property='og:image:width' content='1200'><meta property='og:image:height' content='630'><meta property='og:image:alt' content='AgentQA: AI testing tools and agents directory, re-checked weekly'><meta name='twitter:card' content='summary_large_image'><meta name='twitter:image' content='https://agentqa.sanfire.in/og-card.png'><meta name='twitter:title' content=\"{e(title)}\"><meta name='twitter:description' content=\"{e(desc)}\">")
   cur=lambda k:' aria-current=page' if nav==k else ''
   header=(f"<header class=top><div class=top-in><a class=brand href={p}index.html>{MARK}<span>AgentQA</span></a>"
        f"<nav class=links aria-label=Main><a href={p}index.html{cur('dir')}>Directory</a><a href={p}compare.html{cur('cmp')}>Compare</a><a href={p}guides.html{cur('guides')}>Guides</a>"
@@ -209,7 +209,7 @@ def head_block(h1,lede='',crumbs=None,extra=''):
   c=''
   if crumbs:c="<nav class=crumbs aria-label=Breadcrumb>"+'<span>/</span>'.join(f"<a href={h}>{e(n)}</a>" if h else f"<span>{e(n)}</span>" for n,h in crumbs)+"</nav>"
   return f"<section class=page-head><div class=wrap>{c}<h1>{h1}</h1>"+(f"<p class=lede>{lede}</p>" if lede else '')+extra+"</div></section>"
-os.makedirs(f'{R}/site/tools',exist_ok=True);w=lambda p,s:open(f'{R}/site/{p}','w').write(s)
+os.makedirs(f'{R}/site/tools',exist_ok=True);shutil.copyfile(f'{R}/assets/og-card.png',f'{R}/site/og-card.png');w=lambda p,s:open(f'{R}/site/{p}','w').write(s)
 B={t['slug']:t for t in D}
 CATS=[('open-source-ai-testing-tools.html','Open-source AI testing tools',lambda t:t['open_source'] is True,'Open-source AI test-automation tools and browser agents, with licenses and pricing as stated on each project page.'),
  ('free-ai-testing-tools.html','AI testing tools with a free plan',lambda t:t['free_tier'] is True,'AI test-automation tools that offer a free plan or are free to use, per each vendor\'s pricing page.'),
