@@ -106,7 +106,7 @@
   "prices": []
  },
  "midscene": {
-  "hash": "b915a4ba25309ac45777dc58ddd5af75e2ac6181927150b97066d36e4b3dc9bd",
+  "hash": "125ce97564dd07e840713480ad9506ae0bdf32592e77fdb7eee9db0b012e8a2c",
   "prices": []
  },
  "shortest": {
@@ -146,7 +146,7 @@
   "prices": []
  },
  "testerarmy-e2e": {
-  "hash": "7c9e7a0d1162291ede46800ff59ba44942de74dfdcda3e679455c9afa91f3e16",
+  "hash": "82332c6b684224303546e6dc96bca5a616ea997797b71279cf059790cc27a898",
   "prices": []
  },
  "endtest": {
@@ -500,7 +500,7 @@
   "prices": []
  },
  "testronaut": {
-  "hash": "4f9af383b5ec1bc6b050cea5f4a7d23fc2bca809aa301611d4a28cdc6fffeadc",
+  "hash": "002b222577f7208d66e87bdf4fbf1791406805e6be56597da5cc0b9db876194c",
   "prices": []
  },
  "gen2e": {
@@ -508,7 +508,7 @@
   "prices": []
  },
  "e2e": {
-  "hash": "7c9e7a0d1162291ede46800ff59ba44942de74dfdcda3e679455c9afa91f3e16",
+  "hash": "82332c6b684224303546e6dc96bca5a616ea997797b71279cf059790cc27a898",
   "prices": []
  },
  "approxima-oss": {
@@ -543,7 +543,7 @@
   "prices": []
  },
  "flowproof": {
-  "hash": "7538bfa13bad83f7f0dea805d685a0b156f4140afb1b3365580d8a52ba77ae30",
+  "hash": "aa90bb2906aa91b79ec27290d44c97c055eca7e794075c43d5a119dd52f52358",
   "prices": []
  },
  "finalrun": {
@@ -575,7 +575,7 @@
   "prices": []
  },
  "mobile-agent-testers": {
-  "hash": "0fbed97e6616757aeb9f55b9fe4228528eca8639daba61403cac04d48aa20f5b",
+  "hash": "505622265eed13ef3a6192a62e9f4342367e17b8f93102389cf7ac159dc8a59f",
   "prices": []
  },
  "testpilot": {
@@ -615,7 +615,7 @@
   "prices": []
  },
  "web-agent-testers": {
-  "hash": "1e76653be35d3c701d0721b65c5c792e6ba5b28d7fe76d004bebab5dadc1337a",
+  "hash": "7482d344fa4f58ba7580f02c4bcdda30665f119bee4ac428fc1d855441a8ab87",
   "prices": []
  },
  "cairn": {
@@ -623,7 +623,7 @@
   "prices": []
  },
  "agentic-qe": {
-  "hash": "178e3145d16a77e4722bcf4620c2cc1d8a20bbfa8e2bfaa14b48265e0b14ca26",
+  "hash": "8f9aa7a6f30121e1e055e5093d1323ded3122a496b5be7fd1779ed78f897c16f",
   "prices": []
  },
  "flutter-skill": {
@@ -643,7 +643,7 @@
   "prices": []
  },
  "tapsmith": {
-  "hash": "bd8851b73a0fa582c2aacaaf488bfc5664eba12d2bbfa7d87140d4853aec6145",
+  "hash": "b46068b4168d38b42cf8a5822b469369c95b1a8b65f590302fe68ecbc9128515",
   "prices": []
  },
  "qualiow": {
@@ -671,7 +671,7 @@
   "prices": []
  },
  "agent-device": {
-  "hash": "519fe8bf549806603598ba911df8e7c34992eab7d7e64cc177bdee7c9795d49e",
+  "hash": "1a0057f6b0c35dca66e52370bc586469d2bb4496d25e6984a5f1dcad2f534140",
   "prices": []
  },
  "quern": {
@@ -679,7 +679,7 @@
   "prices": []
  },
  "tapflow": {
-  "hash": "ef78d58f3312959525307cd4df3b46889cbb70d4f16cfbafc7b839754fc6be8d",
+  "hash": "371645c41916bc94d535cdce76e05ce7f52beea1add072129e249f0f28213398",
   "prices": []
  },
  "browser-pilot": {

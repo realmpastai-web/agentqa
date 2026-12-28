@@ -8560,5 +8560,71 @@
   "name": "Rainforest QA",
   "what": "page content changed",
   "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Midscene.js",
+  "what": "page content changed",
+  "url": "https://github.com/web-infra-dev/midscene"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "TesterArmy e2e",
+  "what": "page content changed",
+  "url": "https://github.com/tester-army/e2e"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Testronaut CLI",
+  "what": "page content changed",
+  "url": "https://github.com/mission-testronaut/testronaut-cli"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "e2e",
+  "what": "page content changed",
+  "url": "https://github.com/e2e-inc/e2e"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "flowproof (Automators)",
+  "what": "page content changed",
+  "url": "https://github.com/automators-com/flowproof"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "mobile-agent-testers (pierridotite)",
+  "what": "page content changed",
+  "url": "https://github.com/pierridotite/mobile-agent-testers"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "web-agent-testers (pierridotite)",
+  "what": "page content changed",
+  "url": "https://github.com/pierridotite/web-agent-testers"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Agentic QE (agentic-qe, Agentic QE Fleet)",
+  "what": "page content changed",
+  "url": "https://github.com/proffesor-for-testing/agentic-qe"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Tapsmith",
+  "what": "page content changed",
+  "url": "https://github.com/tapsmith/tapsmith"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "agent-device (Callstack)",
+  "what": "page content changed",
+  "url": "https://github.com/callstack/agent-device"
+ },
+ {
+  "date": "2026-12-28",
+  "name": "tapflow (jo-duchan)",
+  "what": "page content changed",
+  "url": "https://github.com/jo-duchan/tapflow"
  }
 ]
