@@ -2,7 +2,7 @@
 
 > Independent directory of AI test-automation tools and agents: pricing, free tiers, open-source status and integrations from vendor pages.
 
-AgentQA tracks 138 AI test-automation tools and agents. Each listing records category, test types, pricing, free tier, open-source status, integrations and the date the vendor or project page was last checked. '?' means a fact was not verified. There are no ratings or reviews.
+AgentQA tracks 140 AI test-automation tools and agents. Each listing records category, test types, pricing, free tier, open-source status, integrations and the date the vendor or project page was last checked. '?' means a fact was not verified. There are no ratings or reviews.
 
 ## Key pages
 
@@ -204,6 +204,8 @@ AgentQA tracks 138 AI test-automation tools and agents. Each listing records cat
 - [Loupe (bmcreations)](https://agentqa.sanfire.in/tools/loupe.html)
 - [playwright-smart-reporter](https://agentqa.sanfire.in/tools/playwright-smart-reporter.html)
 - [voicetest](https://agentqa.sanfire.in/tools/voicetest.html)
+- [Feather Wand (jmeter-ai)](https://agentqa.sanfire.in/tools/jmeter-ai.html)
+- [AI Natural Language Tests (aiqualitylab)](https://agentqa.sanfire.in/tools/ai-natural-language-tests.html)
 
 ## Sponsor, submissions and contact
 
