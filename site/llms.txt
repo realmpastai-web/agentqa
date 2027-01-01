@@ -2,7 +2,7 @@
 
 > Independent directory of AI test-automation tools and agents: pricing, free tiers, open-source status and integrations from vendor pages.
 
-AgentQA tracks 142 AI test-automation tools and agents. Each listing records category, test types, pricing, free tier, open-source status, integrations and the date the vendor or project page was last checked. '?' means a fact was not verified. There are no ratings or reviews.
+AgentQA tracks 144 AI test-automation tools and agents. Each listing records category, test types, pricing, free tier, open-source status, integrations and the date the vendor or project page was last checked. '?' means a fact was not verified. There are no ratings or reviews.
 
 ## Key pages
 
@@ -208,6 +208,8 @@ AgentQA tracks 142 AI test-automation tools and agents. Each listing records cat
 - [AI Natural Language Tests (aiqualitylab)](https://agentqa.sanfire.in/tools/ai-natural-language-tests.html)
 - [Suitest (suiflex)](https://agentqa.sanfire.in/tools/suitest.html)
 - [Dokimos (dokimos-dev)](https://agentqa.sanfire.in/tools/dokimos.html)
+- [Waza (Microsoft)](https://agentqa.sanfire.in/tools/waza.html)
+- [Supercheck (supercheck-io)](https://agentqa.sanfire.in/tools/supercheck.html)
 
 ## Sponsor, submissions and contact
 
