@@ -9958,5 +9958,17 @@
   "name": "Supercheck (supercheck-io)",
   "what": "page content changed",
   "url": "https://github.com/supercheck-io/supercheck"
+ },
+ {
+  "date": "2027-01-02",
+  "name": "Rainforest QA",
+  "what": "page content changed",
+  "url": "https://www.rainforestqa.com/pricing"
+ },
+ {
+  "date": "2027-01-02",
+  "name": "Loupe (bmcreations)",
+  "what": "page content changed",
+  "url": "https://github.com/bmcreations/loupe"
  }
 ]
